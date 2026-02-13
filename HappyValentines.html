@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Valentine</title>
+
+<style>
+body{
+margin:0;
+background:Pink;
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+font-size:25px;
+font-family:Serif;
+}
+
+.credit{
+position:fixed;
+justify-content:center;
+flex-direction:column;
+bottom:15px;
+center:15px;
+font-size:30px;
+color:Black;
+opacity:2.7;
+}
+ 
+button{
+padding:15px 25px;
+font-size:30px;
+border:none;
+border-radius:10px;
+margin:10px;
+}
+
+#yes{
+background:Red;
+font-family:Arial;
+color:white;
+}
+
+#no{
+background:red;
+font-family:Arial;
+color:white;
+}
+ 
+ .heart{
+position:fixed;
+top:-10px;
+color:red;
+font-size:30px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(110vh);
+}
+ 
+}
+ 
+</style>
+</head>
+
+<body>
+<h1>Will you be my valentine? ꒰⁠⑅⁠ᵕ⁠༚⁠ᵕ⁠꒱⁠˖⁠♡ </h1>
+
+<div>
+<button id="yes" onclick="yes()">Yes </button>
+<button id="no" onclick="no()">Of course </button>
+</div>
+
+<script>
+ 
+setInterval(()=>{
+let h=document.createElement("div");
+h.className="heart";
+
+// random hearts
+let hearts=["❤️","💖","💘","💝","🫶","💌","✨","💐","🌹","🌸","🌷","🏵️","💋","🫀","🫂","💞","💋","langga","dear","mahal","baby"];
+h.innerHTML=hearts[Math.floor(Math.random()*hearts.length)];
+
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(Math.random()*45+55)+"px"; // size (20–40px)
+h.style.animationDuration=(Math.random()*3+2)+"s";
+
+document.body.appendChild(h);
+
+setTimeout(()=>{h.remove()},5000);
+},200); // mas mabilis = mas maraming hearts
+
+
+function yes(){
+ alert("Dahil pinindot mo yung yes syempre wala kanamang choice HAHAAHAHAAH")
+ alert("Ginawa ko tong site na to syempre as a computer science student gusto ko na unique yung message ko.♡⁠(⁠>⁠ ⁠ਊ⁠ ⁠<⁠)⁠♡")
+ alert("at di naman sayang yun kasi gusto ko talaga gawan ka ng ganto. (⁠っ⁠˘⁠з⁠(⁠˘⁠⌣⁠˘⁠ ⁠)")
+ alert("I take 3 days para mabou ko lang tong program codee ko. (⁠ᗒ⁠ᗩ⁠ᗕ⁠)")
+ alert("nakakasira pala ng utak mag isip ng design di ako designer pero ginawa ko to para sayu. hihhihihi")
+ alert("anddddd.....")
+ alert("naglagay din ako ng falling hearts and our call signs. ෆ⁠╹⁠ ⁠.̮⁠ ⁠╹⁠ෆ ")
+ alert("para design (TT)")
+ alert("Soo this is itt!!(⁠✿⁠ ⁠♡⁠‿⁠♡⁠)")
+ alert("Goodmorning babyyy!!, eheeee, today is February 14 and today is Valentine's Day. (⁠ ⁠˘⁠ ⁠³⁠˘⁠)⁠♥");
+ alert("may sasabihin ako ༼⁠ ⁠つ⁠ ⁠◕⁠‿⁠◕⁠ ⁠༽⁠つ");
+ alert("come closerr! ＼⁠(⁠^⁠o⁠^⁠)⁠／")
+ alert("closerrr!!! (⁠･⁠ω⁠･⁠)⁠つ⁠⊂⁠(⁠･⁠ω⁠･⁠)")
+ alert("mwuahhhhhh!!!! (⁠っ⁠˘⁠з⁠(⁠˘⁠⌣⁠˘⁠ ⁠) ")
+ alert("kissss hehehe ෆ⁠╹⁠ ⁠.̮⁠ ⁠╹⁠ෆ")
+ alert("soo itoo nangaaa hiihihi ♡⁠(⁠>⁠ ⁠ਊ⁠ ⁠<⁠)⁠♡")
+ alert("ahmmmm ෆ⁠╹⁠ ⁠.̮⁠ ⁠╹⁠ෆ")
+ alert("I realized I'd rather be honest than keep it to myself. (⁠ ⁠ꈍ⁠ᴗ⁠ꈍ⁠)");
+  
+ alert("Gusto ko padin tuparin mga pangako natin sa isat isa. ಡ⁠ ͜⁠ ⁠ʖ⁠ ⁠ಡ");
+  
+ alert("Always keep your promise, okay? and you know it already. hihhih (⁠ ⁠╹⁠▽⁠╹⁠ ⁠)")
+  
+ alert("mag iingat ka lagi tsaka wag mo hayaan sarili mo (⁠⊃⁠｡⁠•́⁠‿⁠•̀⁠｡⁠)⁠⊃")
+
+ alert("i hope in the future don nanatin ma tupad lahat ng pangako natin ヾ⁠(⁠˙⁠❥⁠˙⁠)⁠ﾉ");
+
+ alert("pero gusto ko padin sabihin sayu na i cared padin at lagi kang may lugar sa puso ko. (⁠✿⁠ ⁠♡⁠‿⁠♡⁠)");
+ alert("Happy Valentine’s Day (⁠✿⁠ ⁠♡⁠‿⁠♡⁠) I just want to say that you mean a lot to me, more than you probably realize. Even on quiet days, you still cross my mind. I may not be perfect, but I care sincerely, and I truly wish you happiness. Thank you for being part of my story. Always take care, okay? ♡⁠(⁠>⁠ ⁠ਊ⁠ ⁠<⁠)⁠♡")
+  
+ alert("Again and again, Happy Valentines, enjoy this day. (⁠≧⁠▽⁠≦⁠)");
+ alert("(⁠ ⁠◜⁠‿⁠◝⁠ ⁠)⁠♡")
+}
+
+function no(){
+  alert("Dahil pinindot mo yung yes syempre wala kanamang choice HAHAAHAHAAH")
+ alert("Ginawa ko tong site na to syempre as a computer science student gusto ko na unique yung message ko.♡⁠(⁠>⁠ ⁠ਊ⁠ ⁠<⁠)⁠♡")
+ alert("at di naman sayang yun kasi gusto ko talaga gawan ka ng ganto. (⁠っ⁠˘⁠з⁠(⁠˘⁠⌣⁠˘⁠ ⁠)")
+ alert("I spent 3 days para mabou ko lang tong program codee ko. (⁠ᗒ⁠ᗩ⁠ᗕ⁠)")
+ alert("nakakasira pala ng utak mag isip ng design di ako designer pero ginawa ko to para sayu. hihhihihi")
+ alert("anddddd.....")
+ alert("naglagay din ako ng falling hearts and our call signs. ෆ⁠╹⁠ ⁠.̮⁠ ⁠╹⁠ෆ ")
+ alert("para design (TT)")
+ alert("Soo this is itt!!(⁠✿⁠ ⁠♡⁠‿⁠♡⁠)")
+ alert("Goodmorning babyy, eheee, today is February 14 and today is Valentine's Day. (⁠ ⁠˘⁠ ⁠³⁠˘⁠)⁠♥");
+ alert("may sasabihin ako ༼⁠ ⁠つ⁠ ⁠◕⁠‿⁠◕⁠ ⁠༽⁠つ");
+ alert("come closerr! ＼⁠(⁠^⁠o⁠^⁠)⁠／")
+ alert("closerrr!!! (⁠･⁠ω⁠･⁠)⁠つ⁠⊂⁠(⁠･⁠ω⁠･⁠)")
+ alert("mwuahhhhhh!!!! (⁠っ⁠˘⁠з⁠(⁠˘⁠⌣⁠˘⁠ ⁠) ")
+ alert("kissss hehehe ෆ⁠╹⁠ ⁠.̮⁠ ⁠╹⁠ෆ")
+ alert("soo itoo nangaaa hiihihi ♡⁠(⁠>⁠ ⁠ਊ⁠ ⁠<⁠)⁠♡")
+ alert("ahmmmm ෆ⁠╹⁠ ⁠.̮⁠ ⁠╹⁠ෆ")
+ alert("I realized I'd rather be honest than keep it to myself. (⁠ ⁠ꈍ⁠ᴗ⁠ꈍ⁠)");
+  
+ alert("Gusto ko padin tuparin mga pangako natin sa isat isat. ಡ⁠ ͜⁠ ⁠ʖ⁠ ⁠ಡ");
+  
+ alert("Always keep your promise, okay? and you know it already. hihhih (⁠ ⁠╹⁠▽⁠╹⁠ ⁠)")
+ 
+ alert("mag iingat ka lagi tsaka wag mo hayaan sarili mo (⁠⊃⁠｡⁠•́⁠‿⁠•̀⁠｡⁠)⁠⊃")
+
+ alert("i hope in the future don nanatin ma tupad lahat ng pangako natin ヾ⁠(⁠˙⁠❥⁠˙⁠)⁠ﾉ");
+
+ alert("pero gusto ko padin sabihin sayu na i cared padin at lagi kang may lugar sa puso ko. (⁠✿⁠ ⁠♡⁠‿⁠♡⁠)");
+ alert("Happy Valentine’s Day ♡⁠(⁠>⁠ ⁠ਊ⁠ ⁠<⁠)⁠♡ I just want to say that you mean a lot to me, more than you probably realize. Even on quiet days, you still cross my mind. I may not be perfect, but I care sincerely, and I truly wish you happiness. Thank you for being part of my story. Always take care, okay? (⁠✿⁠ ⁠♡⁠‿⁠♡⁠)")
+  
+ alert("Again and again, Happy Valentines, enjoy this day. (⁠≧⁠▽⁠≦⁠)");
+ alert("(⁠ ⁠◜⁠‿⁠◝⁠ ⁠)⁠♡")
+
+
+}
+ 
+
+</script>
+<div class="credit">Made by Enzo your GREATEST LOVE. 💗</div>
+</body>
+</html>
